@@ -78,3 +78,5 @@ node cli/makefun.mjs grade-local --kit . --bot <this-repo> --driver docker
 ```
 
 No configuration, environment variables, secrets or network access are used.
+
+Validated locally before submission.
